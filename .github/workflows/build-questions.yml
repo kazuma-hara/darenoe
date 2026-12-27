@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - '.github/workflows/build-questions.yml'
+      - 'scripts/build_questions.py'
 permissions:
   contents: write
 concurrency:
@@ -12,7 +13,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 180
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
