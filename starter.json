@@ -180,5 +180,103 @@
       "source": "独自解説（作品資料）",
       "url": "https://en.wikipedia.org/wiki/The_Scream"
     }
+  },
+  {
+    "title": "A Sunday Afternoon on the Island of La Grande Jatte",
+    "titleJa": "グランド・ジャット島の日曜日の午後",
+    "artist": "Georges Seurat",
+    "artistJa": "ジョルジュ・スーラ",
+    "date_display": "1884–1886",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Georges%20Seurat%20-%20A%20Sunday%20on%20La%20Grande%20Jatte%20-%201884%20-%20Google%20Art%20Project.jpg?width=800",
+    "url": "https://commons.wikimedia.org/wiki/File:Georges%20Seurat%20-%20A%20Sunday%20on%20La%20Grande%20Jatte%20-%201884%20-%20Google%20Art%20Project.jpg",
+    "note": {
+      "body": "セーヌ川沿いで余暇を過ごす人々を描いた大作。細かな色点を並べる点描技法が特徴である。離れて見ると色が視覚的に混ざり合う。人物の静かな姿勢は画面に規則的なリズムを与える。シカゴ美術館に所蔵されている。",
+      "source": "独自解説（作品資料）",
+      "url": "https://en.wikipedia.org/wiki/A_Sunday_Afternoon_on_the_Island_of_La_Grande_Jatte"
+    }
+  },
+  {
+    "title": "The Great Wave off Kanagawa",
+    "titleJa": "神奈川沖浪裏",
+    "artist": "Katsushika Hokusai",
+    "artistJa": "葛飾北斎",
+    "date_display": "1831頃",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Great%20Wave%20off%20Kanagawa2.jpg?width=800",
+    "url": "https://commons.wikimedia.org/wiki/File:Great%20Wave%20off%20Kanagawa2.jpg",
+    "note": {
+      "body": "富嶽三十六景の一図である。巨大な波の向こうに小さく富士山が見える。波頭の形は爪のように鋭く表現される。舟と波の対比が自然の力を強調する。木版画であり、油彩画とは異なる線と色面の表現が見どころである。",
+      "source": "独自解説（作品資料）",
+      "url": "https://en.wikipedia.org/wiki/The_Great_Wave_off_Kanagawa"
+    }
+  },
+  {
+    "title": "Wanderer above the Sea of Fog",
+    "titleJa": "雲海の上の旅人",
+    "artist": "Caspar David Friedrich",
+    "artistJa": "カスパー・ダーヴィト・フリードリヒ",
+    "date_display": "1818頃",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Caspar%20David%20Friedrich%20-%20Wanderer%20above%20the%20Sea%20of%20Fog.jpeg?width=800",
+    "url": "https://commons.wikimedia.org/wiki/File:Caspar%20David%20Friedrich%20-%20Wanderer%20above%20the%20Sea%20of%20Fog.jpeg",
+    "note": {
+      "body": "岩の上に立つ人物が雲海を見渡している。鑑賞者は人物の背後から同じ景色を眺める構図になっている。霧に覆われた山々は空間の広がりを強調する。自然の壮大さと人間の内面を結びつけるドイツ・ロマン主義の代表例である。ハンブルク美術館に所蔵されている。",
+      "source": "独自解説（作品資料）",
+      "url": "https://en.wikipedia.org/wiki/Wanderer_above_the_Sea_of_Fog"
+    }
+  },
+  {
+    "title": "The Arnolfini Portrait",
+    "titleJa": "アルノルフィーニ夫妻像",
+    "artist": "Jan van Eyck",
+    "artistJa": "ヤン・ファン・エイク",
+    "date_display": "1434",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Van%20Eyck%20-%20Arnolfini%20Portrait.jpg?width=800",
+    "url": "https://commons.wikimedia.org/wiki/File:Van%20Eyck%20-%20Arnolfini%20Portrait.jpg",
+    "note": {
+      "body": "室内に立つ男女を精密に描いた初期ネーデルラント絵画。衣服や家具の質感が細かく表現される。奥の凸面鏡には室内の別の方向が映っている。描かれた品々の意味については複数の解釈がある。ロンドンのナショナル・ギャラリーに所蔵されている。",
+      "source": "独自解説（作品資料）",
+      "url": "https://en.wikipedia.org/wiki/The_Arnolfini_Portrait"
+    }
+  },
+  {
+    "title": "The School of Athens",
+    "titleJa": "アテナイの学堂",
+    "artist": "Raphael",
+    "artistJa": "ラファエロ・サンティ",
+    "date_display": "1509–1511頃",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Raphael%20School%20of%20Athens.jpg?width=800",
+    "url": "https://commons.wikimedia.org/wiki/File:Raphael%20School%20of%20Athens.jpg",
+    "note": {
+      "body": "古代の哲学者たちを壮大な建築空間に集めた壁画。中央にはプラトンとアリストテレスが立つ。建築の遠近法が視線を中央に導く。人物の身振りや配置によって知的な交流が表現される。バチカン宮殿の署名の間を飾る作品である。",
+      "source": "独自解説（作品資料）",
+      "url": "https://en.wikipedia.org/wiki/The_School_of_Athens"
+    }
+  },
+  {
+    "title": "The Swing",
+    "titleJa": "ぶらんこ",
+    "artist": "Jean-Honoré Fragonard",
+    "artistJa": "ジャン＝オノレ・フラゴナール",
+    "date_display": "1767頃",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Fragonard%2C%20The%20Swing.jpg?width=800",
+    "url": "https://commons.wikimedia.org/wiki/File:Fragonard%2C%20The%20Swing.jpg",
+    "note": {
+      "body": "庭園でぶらんこに乗る女性を描いたロココ絵画。淡い桃色の衣装が緑豊かな背景から浮かび上がる。飛んでいく靴が軽快な動きを生む。周囲の人物や彫像には恋愛を暗示する要素が見られる。ロンドンのウォレス・コレクションに所蔵されている。",
+      "source": "独自解説（作品資料）",
+      "url": "https://en.wikipedia.org/wiki/The_Swing"
+    }
+  },
+  {
+    "title": "The Fighting Temeraire",
+    "titleJa": "戦艦テメレール号",
+    "artist": "J. M. W. Turner",
+    "artistJa": "ジョゼフ・マロード・ウィリアム・ターナー",
+    "date_display": "1839",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph%20Mallord%20William%20Turner%20-%20The%20Fighting%20Temeraire%20tugged%20to%20her%20last%20berth%20to%20be%20broken%20up%2C%201838%20-%20Google%20Art%20Project.jpg?width=800",
+    "url": "https://commons.wikimedia.org/wiki/File:Joseph%20Mallord%20William%20Turner%20-%20The%20Fighting%20Temeraire%20tugged%20to%20her%20last%20berth%20to%20be%20broken%20up%2C%201838%20-%20Google%20Art%20Project.jpg",
+    "note": {
+      "body": "退役した帆船が蒸気船に曳航される情景を描く。白く輝く帆船と黒い蒸気船が対照をなす。夕日の暖色が時代の移り変わりを印象づける。光と大気の表現はターナーの重要な特徴である。ロンドンのナショナル・ギャラリーに所蔵されている。",
+      "source": "独自解説（作品資料）",
+      "url": "https://en.wikipedia.org/wiki/The_Fighting_Temeraire"
+    }
   }
 ]
