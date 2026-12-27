@@ -278,5 +278,145 @@
       "source": "独自解説（作品資料）",
       "url": "https://en.wikipedia.org/wiki/The_Fighting_Temeraire"
     }
+  },
+  {
+    "title": "The Last Supper",
+    "titleJa": "最後の晩餐",
+    "artist": "Leonardo da Vinci",
+    "artistJa": "レオナルド・ダ・ヴィンチ",
+    "date_display": "1495–1498頃",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Leonardo%20da%20Vinci%20(1452-1519)%20-%20The%20Last%20Supper%20(1495-1498).jpg?width=800",
+    "url": "https://commons.wikimedia.org/wiki/File:Leonardo%20da%20Vinci%20(1452-1519)%20-%20The%20Last%20Supper%20(1495-1498).jpg",
+    "note": {
+      "body": "キリストが弟子の裏切りを予告する場面を描く。弟子たちは身振りによって異なる反応を示す。遠近法の消失点はキリストの頭部付近に置かれている。人物は三人ずつのまとまりを形成する。ミラノのサンタ・マリア・デッレ・グラツィエ修道院に残る壁画である。",
+      "source": "独自解説（作品資料）",
+      "url": "https://en.wikipedia.org/wiki/The_Last_Supper"
+    }
+  },
+  {
+    "title": "The Creation of Adam",
+    "titleJa": "アダムの創造",
+    "artist": "Michelangelo Buonarroti",
+    "artistJa": "ミケランジェロ・ブオナローティ",
+    "date_display": "1511頃",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Michelangelo%20-%20Creation%20of%20Adam%20(cropped).jpg?width=800",
+    "url": "https://commons.wikimedia.org/wiki/File:Michelangelo%20-%20Creation%20of%20Adam%20(cropped).jpg",
+    "note": {
+      "body": "旧約聖書の人間創造を題材とする。神とアダムの指先が触れそうな瞬間が中心となる。筋肉の表現には彫刻家としての人体への関心が表れる。二つの人物群の間の空間が緊張感を生む。システィーナ礼拝堂天井画の一部である。",
+      "source": "独自解説（作品資料）",
+      "url": "https://en.wikipedia.org/wiki/The_Creation_of_Adam"
+    }
+  },
+  {
+    "title": "The Milkmaid",
+    "titleJa": "牛乳を注ぐ女",
+    "artist": "Johannes Vermeer",
+    "artistJa": "ヨハネス・フェルメール",
+    "date_display": "1658–1660頃",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Johannes%20Vermeer%20-%20Het%20melkmeisje%20-%20Google%20Art%20Project.jpg?width=800",
+    "url": "https://commons.wikimedia.org/wiki/File:Johannes%20Vermeer%20-%20Het%20melkmeisje%20-%20Google%20Art%20Project.jpg",
+    "note": {
+      "body": "台所で牛乳を注ぐ女性を描く。左の窓から入る光が壁や衣服を照らす。パンの表面には細かな光の粒が見られる。日常の動作を静かで集中した場面として表現している。アムステルダム国立美術館に所蔵されている。",
+      "source": "独自解説（作品資料）",
+      "url": "https://en.wikipedia.org/wiki/The_Milkmaid"
+    }
+  },
+  {
+    "title": "The Raft of the Medusa",
+    "titleJa": "メデューズ号の筏",
+    "artist": "Théodore Géricault",
+    "artistJa": "テオドール・ジェリコー",
+    "date_display": "1818–1819",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/JEAN%20LOUIS%20TH%C3%89ODORE%20G%C3%89RICAULT%20-%20La%20Balsa%20de%20la%20Medusa%20(Museo%20del%20Louvre%2C%201818-19).jpg?width=800",
+    "url": "https://commons.wikimedia.org/wiki/File:JEAN%20LOUIS%20TH%C3%89ODORE%20G%C3%89RICAULT%20-%20La%20Balsa%20de%20la%20Medusa%20(Museo%20del%20Louvre%2C%201818-19).jpg",
+    "note": {
+      "body": "フランスの軍艦の遭難事件を題材にした大作。筏の上の人物たちは遠方の船に希望を託す。斜めに伸びる人物群が画面に強い動きを与える。暗い色調と荒れた海が絶望と希望の対立を強調する。ルーヴル美術館に所蔵されている。",
+      "source": "独自解説（作品資料）",
+      "url": "https://en.wikipedia.org/wiki/The_Raft_of_the_Medusa"
+    }
+  },
+  {
+    "title": "Olympia",
+    "titleJa": "オランピア",
+    "artist": "Édouard Manet",
+    "artistJa": "エドゥアール・マネ",
+    "date_display": "1863",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Edouard%20Manet%20-%20Olympia%20-%20Google%20Art%20Project.jpg?width=800",
+    "url": "https://commons.wikimedia.org/wiki/File:Edouard%20Manet%20-%20Olympia%20-%20Google%20Art%20Project.jpg",
+    "note": {
+      "body": "横たわる女性が鑑賞者を正面から見つめる。古典的なヴィーナス像を参照しつつ同時代の人物を描いた。明暗の急な切り替えと平面的な色彩が特徴である。1865年のサロンで大きな論争を呼んだ。オルセー美術館に所蔵されている。",
+      "source": "独自解説（作品資料）",
+      "url": "https://en.wikipedia.org/wiki/Olympia"
+    }
+  },
+  {
+    "title": "The Sleeping Gypsy",
+    "titleJa": "眠るジプシー女",
+    "artist": "Henri Rousseau",
+    "artistJa": "アンリ・ルソー",
+    "date_display": "1897",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Henri%20Rousseau%20-%20The%20Sleeping%20Gypsy%20-%20Google%20Art%20Project.jpg?width=800",
+    "url": "https://commons.wikimedia.org/wiki/File:Henri%20Rousseau%20-%20The%20Sleeping%20Gypsy%20-%20Google%20Art%20Project.jpg",
+    "note": {
+      "body": "月夜の荒野で眠る人物とライオンを描く。動物は眠る人物に近づいているが襲う様子はない。輪郭の明瞭な形と平坦な色面が夢のような雰囲気を生む。現実の風景というより想像力によって構成された場面である。ニューヨーク近代美術館に所蔵されている。",
+      "source": "独自解説（作品資料）",
+      "url": "https://en.wikipedia.org/wiki/The_Sleeping_Gypsy"
+    }
+  },
+  {
+    "title": "The Card Players",
+    "titleJa": "カード遊びをする人々",
+    "artist": "Paul Cézanne",
+    "artistJa": "ポール・セザンヌ",
+    "date_display": "1890年代",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul%20C%C3%A9zanne%20-%20Les%20Joueurs%20de%20cartes.jpg?width=800",
+    "url": "https://commons.wikimedia.org/wiki/File:Paul%20C%C3%A9zanne%20-%20Les%20Joueurs%20de%20cartes.jpg",
+    "note": {
+      "body": "向かい合ってカードを持つ男性たちを描く。人物の姿勢は静かで画面全体に安定感がある。衣服や背景は色のまとまりとして構成されている。セザンヌは同じ主題で複数の作品を制作した。日常的な題材を通して形と空間の関係を探究している。",
+      "source": "独自解説（作品資料）",
+      "url": "https://en.wikipedia.org/wiki/The_Card_Players"
+    }
+  },
+  {
+    "title": "The Ballet Class",
+    "titleJa": "バレエの授業",
+    "artist": "Edgar Degas",
+    "artistJa": "エドガー・ドガ",
+    "date_display": "1871–1874頃",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Edgar%20Degas%20-%20The%20Ballet%20Class%20-%20Google%20Art%20Project.jpg?width=800",
+    "url": "https://commons.wikimedia.org/wiki/File:Edgar%20Degas%20-%20The%20Ballet%20Class%20-%20Google%20Art%20Project.jpg",
+    "note": {
+      "body": "踊り子たちが稽古する室内を描く。舞台上の華やかさではなく練習中の自然な姿が主題である。床の斜めの線が空間の奥行きを作る。人物を画面の端に配置する構図には写真を思わせる特徴がある。ドガは踊り子の動作を繰り返し研究した。",
+      "source": "独自解説（作品資料）",
+      "url": "https://en.wikipedia.org/wiki/The_Ballet_Class"
+    }
+  },
+  {
+    "title": "The Garden of Earthly Delights",
+    "titleJa": "快楽の園",
+    "artist": "Hieronymus Bosch",
+    "artistJa": "ヒエロニムス・ボス",
+    "date_display": "1490–1510頃",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Garden%20of%20Earthly%20Delights%20by%20Bosch%20High%20Resolution.jpg?width=800",
+    "url": "https://commons.wikimedia.org/wiki/File:The%20Garden%20of%20Earthly%20Delights%20by%20Bosch%20High%20Resolution.jpg",
+    "note": {
+      "body": "三連画の形式で楽園や人間の営み、地獄を描く。中央には奇妙な生物や巨大な果実が多数登場する。右側の暗い画面は中央の明るい色彩と対照をなす。全体の意味についてはさまざまな解釈がある。プラド美術館に所蔵されている。",
+      "source": "独自解説（作品資料）",
+      "url": "https://en.wikipedia.org/wiki/The_Garden_of_Earthly_Delights"
+    }
+  },
+  {
+    "title": "The Tower of Babel",
+    "titleJa": "バベルの塔",
+    "artist": "Pieter Bruegel the Elder",
+    "artistJa": "ピーテル・ブリューゲル（父）",
+    "date_display": "1563",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Pieter%20Bruegel%20the%20Elder%20-%20The%20Tower%20of%20Babel%20(Vienna)%20-%20Google%20Art%20Project.jpg?width=800",
+    "url": "https://commons.wikimedia.org/wiki/File:Pieter%20Bruegel%20the%20Elder%20-%20The%20Tower%20of%20Babel%20(Vienna)%20-%20Google%20Art%20Project.jpg",
+    "note": {
+      "body": "旧約聖書の巨大な塔の建設を題材とする。塔の外観には古代ローマの建築を思わせるアーチが並ぶ。小さな労働者や機械が建設の規模を示す。壮大な計画と構造の不安定さが同時に表現されている。ウィーンの美術史美術館に所蔵されている。",
+      "source": "独自解説（作品資料）",
+      "url": "https://en.wikipedia.org/wiki/The_Tower_of_Babel"
+    }
   }
 ]
