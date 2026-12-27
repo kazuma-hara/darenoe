@@ -1,0 +1,56 @@
+name: Cache artwork images
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/cache-images.yml'
+      - 'starter.json'
+permissions:
+  contents: write
+jobs:
+  cache:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install requests pillow
+      - run: |
+          python - <<'PY'
+          import requests,json,time,io
+          from pathlib import Path
+          from PIL import Image
+          p=Path('starter.json')
+          rows=json.loads(p.read_text())
+          Path('images').mkdir(exist_ok=True)
+          s=requests.Session()
+          s.headers['User-Agent']='DarenoeArtQuiz/1.0 (https://github.com/kazuma-hara/darenoe)'
+          for i,x in enumerate(rows):
+              dest=Path('images')/f'art-{i+1}.jpg'
+              if dest.exists():
+                  x['src']=str(dest)
+                  continue
+              urls=[x['src']]
+              try:
+                  d=s.get('https://en.wikipedia.org/w/api.php',params=dict(action='query',titles=x['title'],redirects=1,prop='pageimages',piprop='thumbnail',pithumbsize=800,format='json'),timeout=15).json()
+                  for page in d.get('query',{}).get('pages',{}).values():
+                      if page.get('thumbnail'): urls.append(page['thumbnail']['source'])
+              except Exception as e: print(e)
+              for url in urls:
+                  try:
+                      res=s.get(url,timeout=20);res.raise_for_status()
+                      im=Image.open(io.BytesIO(res.content)).convert('RGB')
+                      im.thumbnail((1000,1000))
+                      im.save(dest,quality=88)
+                      x['src']=str(dest)
+                      print('OK',x['title'],flush=True)
+                      break
+                  except Exception as e: print('FAILED',x['title'],e,flush=True)
+                  time.sleep(2)
+          p.write_text(json.dumps(rows,ensure_ascii=False,indent=2))
+          PY
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add images starter.json
+          git diff --cached --quiet || git commit -m "Cache artwork images"
+          git pull --rebase
+          git push
