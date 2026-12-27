@@ -1,4 +1,4 @@
-import json, time, re, html, concurrent.futures
+import json, time, re, html, concurrent.futures, subprocess
 import requests
 from bs4 import BeautifulSoup
 from deep_translator import GoogleTranslator
@@ -40,6 +40,12 @@ def build():
   seen.add(key)
   out.append(dict(title=title,artist=artist,artistJa=artistja,date_display=date,src=img,url=url,note=dict(body=ja,source=source,url=sourceurl,translated=True)))
   print(len(out),title,flush=True)
+  if len(out)%10==0:
+   Path('questions.json').write_text(json.dumps(out,ensure_ascii=False,indent=2),encoding='utf-8')
+   subprocess.run(['git','add','questions.json'],check=True)
+   subprocess.run(['git','commit','-m','Publish '+str(len(out))+' questions'],check=True)
+   subprocess.run(['git','pull','--rebase'],check=True)
+   subprocess.run(['git','push'],check=True)
  # Met candidates: require artwork-specific Wikipedia commentary.
  for artist in ['Rembrandt','Vermeer','Rubens','Velázquez','Goya','Turner','Constable','Botticelli','Raphael','Titian','El Greco','Caravaggio','Monet','Van Gogh','Degas','Renoir','Cézanne','Manet','Millet','Courbet','Delacroix']:
   if len(out)>=80:break
