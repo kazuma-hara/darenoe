@@ -4,7 +4,7 @@
     "artist": "Vincent van Gogh",
     "artistJa": "フィンセント・ファン・ゴッホ",
     "date_display": "1889",
-    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Van%20Gogh%20-%20Starry%20Night%20-%20Google%20Art%20Project.jpg?width=800",
+    "src": "images/art-1.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Van%20Gogh%20-%20Starry%20Night%20-%20Google%20Art%20Project.jpg",
     "note": {
       "body": "渦巻く夜空と糸杉が画面を支配する。サン＝レミの療養院に滞在していた時期の作品で、強い筆触と青・黄の対比が特徴。 画面下には静かな村が広がり、激しく動く空との対照をなす。実景をそのまま写すのではなく、観察と想像を組み合わせている。糸杉は地上と空をつなぐように伸び、構図に垂直方向の動きを与える。",
@@ -18,7 +18,7 @@
     "artist": "Johannes Vermeer",
     "artistJa": "ヨハネス・フェルメール",
     "date_display": "1665頃",
-    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Meisje%20met%20de%20parel.jpg?width=800",
+    "src": "images/art-2.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Meisje%20met%20de%20parel.jpg",
     "note": {
       "body": "暗い背景から振り返る少女が浮かび上がる。特定人物の肖像というより、表情や衣装を研究するトローニーとされる。 青と黄色のターバンは顔の明るさを引き立てる。耳飾りは少ない筆触で光沢を表現している。背景の細部を省くことで、少女の視線と唇に注意が集まる。",
@@ -32,7 +32,7 @@
     "artist": "Sandro Botticelli",
     "artistJa": "サンドロ・ボッティチェリ",
     "date_display": "1485頃",
-    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sandro%20Botticelli%20-%20La%20nascita%20di%20Venere%20-%20Google%20Art%20Project%20-%20edited.jpg?width=800",
+    "src": "images/art-3.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Sandro%20Botticelli%20-%20La%20nascita%20di%20Venere%20-%20Google%20Art%20Project%20-%20edited.jpg",
     "note": {
       "body": "貝殻に乗ったヴィーナスが岸辺に到着する神話の場面。流れる髪や衣服の輪郭線に初期ルネサンスの優美な表現が見られる。 左側の風の神がヴィーナスを岸へ吹き寄せる。右側では女性が衣を広げて迎えようとしている。人体の自然な重量感よりも、輪郭の美しさや神話的な理想が重視されている。",
@@ -46,7 +46,7 @@
     "artist": "Rembrandt van Rijn",
     "artistJa": "レンブラント・ファン・レイン",
     "date_display": "1642",
-    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Night%20Watch%20-%20HD.jpg?width=800",
+    "src": "images/art-4.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:The%20Night%20Watch%20-%20HD.jpg",
     "note": {
       "body": "市民自警団の集団肖像を、人物が動き出す劇的な場面として描く。光と影によって中心人物が強調されている。 中央の隊長と副官の身振りが画面の動きを生む。周囲の人物は異なる方向を向き、通常の整列した集団肖像とは異なる。明暗の演出が人物の配置に奥行きを与えている。",
@@ -60,7 +60,7 @@
     "artist": "Diego Velázquez",
     "artistJa": "ディエゴ・ベラスケス",
     "date_display": "1656",
-    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Las%20Meninas%2C%20by%20Diego%20Vel%C3%A1zquez%2C%20from%20Prado%20in%20Google%20Earth.jpg?width=800",
+    "src": "images/art-5.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Las%20Meninas%2C%20by%20Diego%20Vel%C3%A1zquez%2C%20from%20Prado%20in%20Google%20Earth.jpg",
     "note": {
       "body": "王女マルガリータと侍女たち、画家自身を描く宮廷画。奥の鏡と人物の視線が、鑑賞者の位置を意識させる複雑な構成を作る。 左側には大きな画布が置かれ、奥には開いた扉が見える。鏡には国王夫妻とされる姿が映っている。絵を見る行為そのものを主題とするような構成が特徴である。",
@@ -74,7 +74,7 @@
     "artist": "Jean-François Millet",
     "artistJa": "ジャン＝フランソワ・ミレー",
     "date_display": "1857",
-    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Fran%C3%A7ois%20Millet%20-%20Gleaners%20-%20Google%20Art%20Project.jpg?width=800",
+    "src": "images/art-6.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois%20Millet%20-%20Gleaners%20-%20Google%20Art%20Project.jpg",
     "note": {
       "body": "収穫後の畑で落ち穂を拾う三人の女性を描く。農村労働を主要な主題に据えた写実主義の代表作。 手前の女性たちの姿勢は、繰り返される労働を印象づける。遠景には豊かな収穫物が描かれ、手前の貧しい労働者との対照をなす。落ち着いた土色が農村の生活感を強めている。",
@@ -88,7 +88,7 @@
     "artist": "Claude Monet",
     "artistJa": "クロード・モネ",
     "date_display": "1872",
-    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Claude%20Monet%2C%20Impression%2C%20soleil%20levant.jpg?width=800",
+    "src": "images/art-7.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Claude%20Monet%2C%20Impression%2C%20soleil%20levant.jpg",
     "note": {
       "body": "ル・アーヴル港の朝を描いた作品。霧の中の船と橙色の太陽を簡潔な筆触で表現し、印象派の名称の由来となった。 水面に映る太陽の光は短い筆触で示される。遠景の船や港の設備は輪郭が曖昧で、朝の空気を感じさせる。物体の細部よりも、その瞬間の光と色の関係が中心となっている。",
@@ -102,7 +102,7 @@
     "artist": "Francisco Goya",
     "artistJa": "フランシスコ・ゴヤ",
     "date_display": "1814",
-    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/El%20Tres%20de%20Mayo%2C%20by%20Francisco%20de%20Goya%2C%20from%20Prado%20thin%20black%20margin.jpg?width=800",
+    "src": "images/art-8.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:El%20Tres%20de%20Mayo%2C%20by%20Francisco%20de%20Goya%2C%20from%20Prado%20thin%20black%20margin.jpg",
     "note": {
       "body": "スペインでの処刑を描いた歴史画。白い衣服の人物と暗い兵士たちの対比によって、戦争の暴力を強く印象づける。 地面の灯りが犠牲者の姿を照らしている。兵士の顔を見せない構成は、個人よりも暴力の仕組みを意識させる。英雄的な勝利ではなく、人間の苦痛を中心に据えた点が重要である。",
@@ -116,7 +116,7 @@
     "artist": "Eugène Delacroix",
     "artistJa": "ウジェーヌ・ドラクロワ",
     "date_display": "1830",
-    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Eug%C3%A8ne%20Delacroix%20-%20Le%2028%20Juillet.%20La%20Libert%C3%A9%20guidant%20le%20peuple.jpg?width=800",
+    "src": "images/art-9.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne%20Delacroix%20-%20Le%2028%20Juillet.%20La%20Libert%C3%A9%20guidant%20le%20peuple.jpg",
     "note": {
       "body": "七月革命を題材に、自由を象徴する女性が旗を掲げて群衆を導く。寓意と現実の出来事を結びつけたロマン主義の作品。 中央の女性を頂点とする三角形の構図が群衆をまとめている。異なる服装の人物が革命への参加を象徴する。旗の赤・白・青が煙や暗い背景の中で強調される。",
@@ -130,7 +130,7 @@
     "artist": "John Constable",
     "artistJa": "ジョン・コンスタブル",
     "date_display": "1821",
-    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Constable%20-%20The%20Hay%20Wain%20(1821).jpg?width=800",
+    "src": "images/art-10.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:John%20Constable%20-%20The%20Hay%20Wain%20(1821).jpg",
     "note": {
       "body": "イングランドの田園で荷車が浅瀬を渡る風景。雲や樹木、水面の描写に、身近な自然への継続的な観察が表れている。 水辺の家や木々が穏やかな生活風景を構成する。空の雲には変化する天候への関心が表れている。理想化された古典的風景ではなく、身近な土地の具体的な観察が作品の基盤となっている。",
@@ -145,7 +145,7 @@
     "artist": "Leonardo da Vinci",
     "artistJa": "レオナルド・ダ・ヴィンチ",
     "date_display": "1503–1519頃",
-    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Mona%20Lisa%2C%20by%20Leonardo%20da%20Vinci%2C%20from%20C2RMF%20retouched.jpg?width=800",
+    "src": "images/art-11.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Mona%20Lisa%2C%20by%20Leonardo%20da%20Vinci%2C%20from%20C2RMF%20retouched.jpg",
     "note": {
       "body": "女性の半身像を描いたルネサンスの肖像画。口元の微笑は明確な輪郭を避けて表現される。スフマートと呼ばれる技法が柔らかな陰影を生む。背景には曲がりくねった道と水辺が広がる。人物と風景の調和も見どころである。",
@@ -173,7 +173,7 @@
     "artist": "Edvard Munch",
     "artistJa": "エドヴァルド・ムンク",
     "date_display": "1893",
-    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Edvard%20Munch%20-%20The%20Scream%20-%20Google%20Art%20Project.jpg?width=800",
+    "src": "images/art-13.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Edvard%20Munch%20-%20The%20Scream%20-%20Google%20Art%20Project.jpg",
     "note": {
       "body": "橋の上で顔を抱える人物を描く。赤い空と波打つ風景が不安を強調する。橋の直線と背景の曲線が対照的である。自然の忠実な再現よりも内面的な感覚を重視している。ムンクは同じ主題を複数の技法で制作した。",
@@ -187,7 +187,7 @@
     "artist": "Georges Seurat",
     "artistJa": "ジョルジュ・スーラ",
     "date_display": "1884–1886",
-    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Georges%20Seurat%20-%20A%20Sunday%20on%20La%20Grande%20Jatte%20-%201884%20-%20Google%20Art%20Project.jpg?width=800",
+    "src": "images/art-14.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Georges%20Seurat%20-%20A%20Sunday%20on%20La%20Grande%20Jatte%20-%201884%20-%20Google%20Art%20Project.jpg",
     "note": {
       "body": "セーヌ川沿いで余暇を過ごす人々を描いた大作。細かな色点を並べる点描技法が特徴である。離れて見ると色が視覚的に混ざり合う。人物の静かな姿勢は画面に規則的なリズムを与える。シカゴ美術館に所蔵されている。",
@@ -201,7 +201,7 @@
     "artist": "Katsushika Hokusai",
     "artistJa": "葛飾北斎",
     "date_display": "1831頃",
-    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Great%20Wave%20off%20Kanagawa2.jpg?width=800",
+    "src": "images/art-15.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Great%20Wave%20off%20Kanagawa2.jpg",
     "note": {
       "body": "富嶽三十六景の一図である。巨大な波の向こうに小さく富士山が見える。波頭の形は爪のように鋭く表現される。舟と波の対比が自然の力を強調する。木版画であり、油彩画とは異なる線と色面の表現が見どころである。",
@@ -215,7 +215,7 @@
     "artist": "Caspar David Friedrich",
     "artistJa": "カスパー・ダーヴィト・フリードリヒ",
     "date_display": "1818頃",
-    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Caspar%20David%20Friedrich%20-%20Wanderer%20above%20the%20Sea%20of%20Fog.jpeg?width=800",
+    "src": "images/art-16.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Caspar%20David%20Friedrich%20-%20Wanderer%20above%20the%20Sea%20of%20Fog.jpeg",
     "note": {
       "body": "岩の上に立つ人物が雲海を見渡している。鑑賞者は人物の背後から同じ景色を眺める構図になっている。霧に覆われた山々は空間の広がりを強調する。自然の壮大さと人間の内面を結びつけるドイツ・ロマン主義の代表例である。ハンブルク美術館に所蔵されている。",
@@ -229,7 +229,7 @@
     "artist": "Jan van Eyck",
     "artistJa": "ヤン・ファン・エイク",
     "date_display": "1434",
-    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Van%20Eyck%20-%20Arnolfini%20Portrait.jpg?width=800",
+    "src": "images/art-17.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Van%20Eyck%20-%20Arnolfini%20Portrait.jpg",
     "note": {
       "body": "室内に立つ男女を精密に描いた初期ネーデルラント絵画。衣服や家具の質感が細かく表現される。奥の凸面鏡には室内の別の方向が映っている。描かれた品々の意味については複数の解釈がある。ロンドンのナショナル・ギャラリーに所蔵されている。",
@@ -243,7 +243,7 @@
     "artist": "Raphael",
     "artistJa": "ラファエロ・サンティ",
     "date_display": "1509–1511頃",
-    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Raphael%20School%20of%20Athens.jpg?width=800",
+    "src": "images/art-18.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Raphael%20School%20of%20Athens.jpg",
     "note": {
       "body": "古代の哲学者たちを壮大な建築空間に集めた壁画。中央にはプラトンとアリストテレスが立つ。建築の遠近法が視線を中央に導く。人物の身振りや配置によって知的な交流が表現される。バチカン宮殿の署名の間を飾る作品である。",
@@ -257,7 +257,7 @@
     "artist": "Jean-Honoré Fragonard",
     "artistJa": "ジャン＝オノレ・フラゴナール",
     "date_display": "1767頃",
-    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Fragonard%2C%20The%20Swing.jpg?width=800",
+    "src": "images/art-19.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Fragonard%2C%20The%20Swing.jpg",
     "note": {
       "body": "庭園でぶらんこに乗る女性を描いたロココ絵画。淡い桃色の衣装が緑豊かな背景から浮かび上がる。飛んでいく靴が軽快な動きを生む。周囲の人物や彫像には恋愛を暗示する要素が見られる。ロンドンのウォレス・コレクションに所蔵されている。",
@@ -271,7 +271,7 @@
     "artist": "J. M. W. Turner",
     "artistJa": "ジョゼフ・マロード・ウィリアム・ターナー",
     "date_display": "1839",
-    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph%20Mallord%20William%20Turner%20-%20The%20Fighting%20Temeraire%20tugged%20to%20her%20last%20berth%20to%20be%20broken%20up%2C%201838%20-%20Google%20Art%20Project.jpg?width=800",
+    "src": "images/art-20.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Joseph%20Mallord%20William%20Turner%20-%20The%20Fighting%20Temeraire%20tugged%20to%20her%20last%20berth%20to%20be%20broken%20up%2C%201838%20-%20Google%20Art%20Project.jpg",
     "note": {
       "body": "退役した帆船が蒸気船に曳航される情景を描く。白く輝く帆船と黒い蒸気船が対照をなす。夕日の暖色が時代の移り変わりを印象づける。光と大気の表現はターナーの重要な特徴である。ロンドンのナショナル・ギャラリーに所蔵されている。",
@@ -285,7 +285,7 @@
     "artist": "Leonardo da Vinci",
     "artistJa": "レオナルド・ダ・ヴィンチ",
     "date_display": "1495–1498頃",
-    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Leonardo%20da%20Vinci%20(1452-1519)%20-%20The%20Last%20Supper%20(1495-1498).jpg?width=800",
+    "src": "images/art-21.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Leonardo%20da%20Vinci%20(1452-1519)%20-%20The%20Last%20Supper%20(1495-1498).jpg",
     "note": {
       "body": "キリストが弟子の裏切りを予告する場面を描く。弟子たちは身振りによって異なる反応を示す。遠近法の消失点はキリストの頭部付近に置かれている。人物は三人ずつのまとまりを形成する。ミラノのサンタ・マリア・デッレ・グラツィエ修道院に残る壁画である。",
@@ -299,7 +299,7 @@
     "artist": "Michelangelo Buonarroti",
     "artistJa": "ミケランジェロ・ブオナローティ",
     "date_display": "1511頃",
-    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Michelangelo%20-%20Creation%20of%20Adam%20(cropped).jpg?width=800",
+    "src": "images/art-22.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Michelangelo%20-%20Creation%20of%20Adam%20(cropped).jpg",
     "note": {
       "body": "旧約聖書の人間創造を題材とする。神とアダムの指先が触れそうな瞬間が中心となる。筋肉の表現には彫刻家としての人体への関心が表れる。二つの人物群の間の空間が緊張感を生む。システィーナ礼拝堂天井画の一部である。",
@@ -313,7 +313,7 @@
     "artist": "Johannes Vermeer",
     "artistJa": "ヨハネス・フェルメール",
     "date_display": "1658–1660頃",
-    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Johannes%20Vermeer%20-%20Het%20melkmeisje%20-%20Google%20Art%20Project.jpg?width=800",
+    "src": "images/art-23.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Johannes%20Vermeer%20-%20Het%20melkmeisje%20-%20Google%20Art%20Project.jpg",
     "note": {
       "body": "台所で牛乳を注ぐ女性を描く。左の窓から入る光が壁や衣服を照らす。パンの表面には細かな光の粒が見られる。日常の動作を静かで集中した場面として表現している。アムステルダム国立美術館に所蔵されている。",
@@ -327,7 +327,7 @@
     "artist": "Théodore Géricault",
     "artistJa": "テオドール・ジェリコー",
     "date_display": "1818–1819",
-    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/JEAN%20LOUIS%20TH%C3%89ODORE%20G%C3%89RICAULT%20-%20La%20Balsa%20de%20la%20Medusa%20(Museo%20del%20Louvre%2C%201818-19).jpg?width=800",
+    "src": "images/art-24.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:JEAN%20LOUIS%20TH%C3%89ODORE%20G%C3%89RICAULT%20-%20La%20Balsa%20de%20la%20Medusa%20(Museo%20del%20Louvre%2C%201818-19).jpg",
     "note": {
       "body": "フランスの軍艦の遭難事件を題材にした大作。筏の上の人物たちは遠方の船に希望を託す。斜めに伸びる人物群が画面に強い動きを与える。暗い色調と荒れた海が絶望と希望の対立を強調する。ルーヴル美術館に所蔵されている。",
@@ -341,7 +341,7 @@
     "artist": "Édouard Manet",
     "artistJa": "エドゥアール・マネ",
     "date_display": "1863",
-    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Edouard%20Manet%20-%20Olympia%20-%20Google%20Art%20Project.jpg?width=800",
+    "src": "images/art-25.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Edouard%20Manet%20-%20Olympia%20-%20Google%20Art%20Project.jpg",
     "note": {
       "body": "横たわる女性が鑑賞者を正面から見つめる。古典的なヴィーナス像を参照しつつ同時代の人物を描いた。明暗の急な切り替えと平面的な色彩が特徴である。1865年のサロンで大きな論争を呼んだ。オルセー美術館に所蔵されている。",
@@ -355,7 +355,7 @@
     "artist": "Henri Rousseau",
     "artistJa": "アンリ・ルソー",
     "date_display": "1897",
-    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Henri%20Rousseau%20-%20The%20Sleeping%20Gypsy%20-%20Google%20Art%20Project.jpg?width=800",
+    "src": "images/art-26.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Henri%20Rousseau%20-%20The%20Sleeping%20Gypsy%20-%20Google%20Art%20Project.jpg",
     "note": {
       "body": "月夜の荒野で眠る人物とライオンを描く。動物は眠る人物に近づいているが襲う様子はない。輪郭の明瞭な形と平坦な色面が夢のような雰囲気を生む。現実の風景というより想像力によって構成された場面である。ニューヨーク近代美術館に所蔵されている。",
@@ -369,7 +369,7 @@
     "artist": "Paul Cézanne",
     "artistJa": "ポール・セザンヌ",
     "date_display": "1890年代",
-    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul%20C%C3%A9zanne%20-%20Les%20Joueurs%20de%20cartes.jpg?width=800",
+    "src": "images/art-27.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Paul%20C%C3%A9zanne%20-%20Les%20Joueurs%20de%20cartes.jpg",
     "note": {
       "body": "向かい合ってカードを持つ男性たちを描く。人物の姿勢は静かで画面全体に安定感がある。衣服や背景は色のまとまりとして構成されている。セザンヌは同じ主題で複数の作品を制作した。日常的な題材を通して形と空間の関係を探究している。",
@@ -383,7 +383,7 @@
     "artist": "Edgar Degas",
     "artistJa": "エドガー・ドガ",
     "date_display": "1871–1874頃",
-    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Edgar%20Degas%20-%20The%20Ballet%20Class%20-%20Google%20Art%20Project.jpg?width=800",
+    "src": "images/art-28.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Edgar%20Degas%20-%20The%20Ballet%20Class%20-%20Google%20Art%20Project.jpg",
     "note": {
       "body": "踊り子たちが稽古する室内を描く。舞台上の華やかさではなく練習中の自然な姿が主題である。床の斜めの線が空間の奥行きを作る。人物を画面の端に配置する構図には写真を思わせる特徴がある。ドガは踊り子の動作を繰り返し研究した。",
@@ -397,7 +397,7 @@
     "artist": "Hieronymus Bosch",
     "artistJa": "ヒエロニムス・ボス",
     "date_display": "1490–1510頃",
-    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Garden%20of%20Earthly%20Delights%20by%20Bosch%20High%20Resolution.jpg?width=800",
+    "src": "images/art-29.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:The%20Garden%20of%20Earthly%20Delights%20by%20Bosch%20High%20Resolution.jpg",
     "note": {
       "body": "三連画の形式で楽園や人間の営み、地獄を描く。中央には奇妙な生物や巨大な果実が多数登場する。右側の暗い画面は中央の明るい色彩と対照をなす。全体の意味についてはさまざまな解釈がある。プラド美術館に所蔵されている。",
@@ -411,7 +411,7 @@
     "artist": "Pieter Bruegel the Elder",
     "artistJa": "ピーテル・ブリューゲル（父）",
     "date_display": "1563",
-    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Pieter%20Bruegel%20the%20Elder%20-%20The%20Tower%20of%20Babel%20(Vienna)%20-%20Google%20Art%20Project.jpg?width=800",
+    "src": "images/art-30.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Pieter%20Bruegel%20the%20Elder%20-%20The%20Tower%20of%20Babel%20(Vienna)%20-%20Google%20Art%20Project.jpg",
     "note": {
       "body": "旧約聖書の巨大な塔の建設を題材とする。塔の外観には古代ローマの建築を思わせるアーチが並ぶ。小さな労働者や機械が建設の規模を示す。壮大な計画と構造の不安定さが同時に表現されている。ウィーンの美術史美術館に所蔵されている。",
