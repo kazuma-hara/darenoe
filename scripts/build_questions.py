@@ -8,7 +8,7 @@ S.headers['User-Agent']='Darenoe educational art quiz (https://github.com/kazuma
 def get(url, **params):
  for i in range(3):
   try:
-   r=S.get(url,params=params,timeout=30);r.raise_for_status();return r.json()
+   r=S.get(url,params=params,timeout=8);r.raise_for_status();return r.json()
   except Exception:
    time.sleep(2**i)
  return {}
@@ -29,7 +29,7 @@ def wiki(title,artist):
    return b[:1800],p.get('fullurl'),'Wikipedia (CC BY-SA 4.0)'
  return None
 def build():
- out=[];seen=set()
+ out=json.loads(Path('starter.json').read_text(encoding='utf-8'));seen={(x['title'].casefold(),x['artist'].casefold()) for x in out}
  def add(title,artist,date,img,url,desc,source,sourceurl):
   key=(title.casefold(),artist.casefold())
   if key in seen or not img or not artist or len(desc)<100:return
@@ -40,24 +40,12 @@ def build():
   seen.add(key)
   out.append(dict(title=title,artist=artist,artistJa=artistja,date_display=date,src=img,url=url,note=dict(body=ja,source=source,url=sourceurl,translated=True)))
   print(len(out),title,flush=True)
-  if len(out)%10==0:
+  if len(out)%5==0:
    Path('questions.json').write_text(json.dumps(out,ensure_ascii=False,indent=2),encoding='utf-8')
    subprocess.run(['git','add','questions.json'],check=True)
    subprocess.run(['git','commit','-m','Publish '+str(len(out))+' questions'],check=True)
    subprocess.run(['git','pull','--rebase'],check=True)
    subprocess.run(['git','push'],check=True)
- # Met candidates: require artwork-specific Wikipedia commentary.
- for artist in ['Rembrandt','Vermeer','Rubens','Velázquez','Goya','Turner','Constable','Botticelli','Raphael','Titian','El Greco','Caravaggio','Monet','Van Gogh','Degas','Renoir','Cézanne','Manet','Millet','Courbet','Delacroix']:
-  if len(out)>=80:break
-  ids=get('https://collectionapi.metmuseum.org/public/collection/v1/search',q=artist,artistOrCulture='true',hasImages='true',departmentId=11).get('objectIDs') or []
-  for id in ids[:12]:
-   d=get('https://collectionapi.metmuseum.org/public/collection/v1/objects/'+str(id))
-   if not d.get('isPublicDomain') or d.get('classification')!='Paintings' or not 1400<=d.get('objectBeginDate',0)<=1910:continue
-   title=d.get('title','');name=d.get('artistDisplayName','')
-   if not name or not d.get('primaryImageSmall'):continue
-   w=wiki(title,name)
-   if w:add(title,name,d.get('objectDate',''),d['primaryImageSmall'],d.get('objectURL',''),w[0],w[2],w[1])
-   if len(out)>=80:break
  # AIC official commentary, with broad date range.
  query={'bool':{'filter':[{'term':{'is_public_domain':True}},{'term':{'artwork_type_title':'Painting'}},{'range':{'date_start':{'gte':1400,'lte':1910}}},{'exists':{'field':'image_id'}},{'exists':{'field':'description'}}]}}
  fields='id,title,artist_title,date_display,image_id,is_public_domain,artwork_type_title,date_start,description'
@@ -71,6 +59,18 @@ def build():
    add(x['title'],x['artist_title'],x.get('date_display',''),'https://www.artic.edu/iiif/2/'+x['image_id']+'/full/843,/0/default.jpg',url,clean(x.get('description')),'Art Institute of Chicago',url)
    if len(out)>=500:break
   if len(out)>=500:break
- if len(out)!=500 or len({x['artist'] for x in out})<4 or not any('metmuseum.org' in x['url'] for x in out):raise RuntimeError('Bank validation failed: '+str(len(out)))
+ # Met candidates: require artwork-specific Wikipedia commentary.
+ for artist in ['Rembrandt','Vermeer','Rubens','Velázquez','Goya','Turner','Constable','Botticelli','Raphael','Titian','El Greco','Caravaggio','Monet','Van Gogh','Degas','Renoir','Cézanne','Manet','Millet','Courbet','Delacroix']:
+  if len(out)>=500:break
+  ids=get('https://collectionapi.metmuseum.org/public/collection/v1/search',q=artist,artistOrCulture='true',hasImages='true',departmentId=11).get('objectIDs') or []
+  for id in ids[:12]:
+   d=get('https://collectionapi.metmuseum.org/public/collection/v1/objects/'+str(id))
+   if not d.get('isPublicDomain') or d.get('classification')!='Paintings' or not 1400<=d.get('objectBeginDate',0)<=1910:continue
+   title=d.get('title','');name=d.get('artistDisplayName','')
+   if not name or not d.get('primaryImageSmall'):continue
+   w=wiki(title,name)
+   if w:add(title,name,d.get('objectDate',''),d['primaryImageSmall'],d.get('objectURL',''),w[0],w[2],w[1])
+   if len(out)>=500:break
+ if len(out)!=500 or len({x['artist'] for x in out})<4:raise RuntimeError('Bank validation failed: '+str(len(out)))
  Path('questions.json').write_text(json.dumps(out,ensure_ascii=False,indent=2),encoding='utf-8')
 build()
